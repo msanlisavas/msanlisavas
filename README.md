@@ -202,7 +202,7 @@
 
   - Open to startup collaborations and consulting
   - Bug bounty hunter on the side
-  - Always up for a chess match
+  - Always up for a chess match!
 
   <br />
 
