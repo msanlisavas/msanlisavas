@@ -13,7 +13,6 @@
 
 <p align="center">
   <a href="https://github.com/msanlisavas/casper-mcp/pkgs/container/casper-mcp"><img src="https://img.shields.io/badge/ghcr.io-casper--mcp-2496ED?logo=docker&logoColor=white" /></a>
-  <a href="https://chromewebstore.google.com/detail/kickinsights/nbaidimnboanjpinoffjpeildjoihhnh"><img src="https://img.shields.io/chrome-web-store/users/nbaidimnboanjpinoffjpeildjoihhnh?label=KickInsights%20users&color=4285F4&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.nuget.org/packages/CSPR.Cloud.Net"><img src="https://img.shields.io/nuget/v/CSPR.Cloud.Net?logo=nuget&label=CSPR.Cloud.Net&color=004880" /></a>
   <a href="https://www.nuget.org/packages/CSPR.Cloud.Net"><img src="https://img.shields.io/nuget/dt/CSPR.Cloud.Net?logo=nuget&label=downloads&color=004880" /></a>
   <a href="https://www.nuget.org/packages/CoinMarketCapDotNet"><img src="https://img.shields.io/nuget/v/CoinMarketCapDotNet?logo=nuget&label=CoinMarketCapDotNet&color=004880" /></a>
