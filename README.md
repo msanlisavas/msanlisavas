@@ -40,7 +40,7 @@
 
   **[CasperAI](https://casperai.ekolsoft.com)** — Answers about Casper Network, verified and cited from its docs and live chain data. Also a hosted MCP server for AI agents, paid per answer by API key or x402.
 
-  **[Era Raid](https://eraraid.com)** — Browser-based on-chain MMORPG. True asset ownership and a PvE/PvP economy settled fully on-chain.
+  **[Ages Below](https://agesbelow.com)** — Free real-time dungeon crawler RPG you play in the browser. Floors, monsters and loot are new on every run, and your best finds can become NFTs on Casper Network. Formerly Era Raid.
 
   **[Rekabet](https://rekabet.app)** — ELO-based ranking platform for any skill or game. Seasons, ladders, cross-domain leaderboards.
 
