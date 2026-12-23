@@ -12,6 +12,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/msanlisavas/sessionherd/releases/latest"><img src="https://img.shields.io/github/v/release/msanlisavas/sessionherd?logo=rust&label=sessionherd&color=C2410C" /></a>
   <a href="https://github.com/msanlisavas/casper-mcp/pkgs/container/casper-mcp"><img src="https://img.shields.io/badge/ghcr.io-casper--mcp-2496ED?logo=docker&logoColor=white" /></a>
   <a href="https://www.nuget.org/packages/CSPR.Cloud.Net"><img src="https://img.shields.io/nuget/v/CSPR.Cloud.Net?logo=nuget&label=CSPR.Cloud.Net&color=004880" /></a>
   <a href="https://www.nuget.org/packages/CSPR.Cloud.Net"><img src="https://img.shields.io/nuget/dt/CSPR.Cloud.Net?logo=nuget&label=downloads&color=004880" /></a>
@@ -37,6 +38,8 @@
   **[CSPR.Vote](https://cspr.vote)** — Governance and voting infrastructure on Casper Network. Nakamoto-coefficient tracking, multi-option on-chain proposals, live
    network-health dashboards.
 
+  **[CasperAI](https://casperai.ekolsoft.com)** — Answers about Casper Network, verified and cited from its docs and live chain data. Also a hosted MCP server for AI agents, paid per answer by API key or x402.
+
   **[Era Raid](https://eraraid.com)** — Browser-based on-chain MMORPG. True asset ownership and a PvE/PvP economy settled fully on-chain.
 
   **[Rekabet](https://rekabet.app)** — ELO-based ranking platform for any skill or game. Seasons, ladders, cross-domain leaderboards.
@@ -58,9 +61,12 @@
 
   ### Open-source
 
-  - **[casper-mcp](https://github.com/msanlisavas/casper-mcp)** — MCP server giving any AI assistant on-chain access to Casper Network (accounts, blocks, deploys,
+- **[sessionherd](https://github.com/msanlisavas/sessionherd)** — Session manager for Claude Code. Brings every session back after a reboot, shows which ones need you, and lets you chat with them, approve commands and change models from one page. One small Rust program for Windows, Linux and macOS (experimental).
+- **[CHAINLEASH](https://github.com/msanlisavas/chainleash)** — An AI treasury agent on Casper that can rebalance staked CSPR but cannot withdraw it: caps, validator allowlist and kill-switch are enforced by the contract, not the server. Casper Agentic Buildathon 2026. [Live on testnet](https://chainleash.ekolsoft.com).
+- **[casper-llms](https://github.com/msanlisavas/casper-llms)** — Casper documentation in a form AI tools can read, a checked directory of MCP servers, skills and APIs for Casper, and a Claude Code plugin marketplace.
+- **[casper-mcp](https://github.com/msanlisavas/casper-mcp)** — MCP server giving any AI assistant on-chain access to Casper Network (accounts, blocks, deploys,
   validators, contracts, NFTs). C#, stdio + SSE. Install via `dotnet tool install -g CasperMcp` or `docker pull ghcr.io/msanlisavas/casper-mcp`.
-  - **[KickInsights](https://github.com/msanlisavas/KickInsights)** — [Chrome
+- **[KickInsights](https://github.com/msanlisavas/KickInsights)** — [Chrome
   extension](https://chromewebstore.google.com/detail/kickinsights/nbaidimnboanjpinoffjpeildjoihhnh) that estimates real Kick.com viewer counts by intercepting
   chat WebSockets and applying participation-rate modeling. Live on the Chrome Web Store.
 - **[CSPR.Cloud.Net](https://github.com/msanlisavas/CSPR.Cloud.Net)** — .NET wrapper for the CSPR.Cloud API. [![NuGet](https://img.shields.io/nuget/v/CSPR.Cloud.Net?logo=nuget&label=nuget&color=004880)](https://www.nuget.org/packages/CSPR.Cloud.Net) [![Downloads](https://img.shields.io/nuget/dt/CSPR.Cloud.Net?logo=nuget&label=downloads&color=004880)](https://www.nuget.org/packages/CSPR.Cloud.Net)
